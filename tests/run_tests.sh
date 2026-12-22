@@ -43,6 +43,9 @@ report $r "TC15 nap/go 50 lan"
 
 ! dmesg | grep -E "BUG:|Oops|WARNING:|Call Trace"
 report $? "TC16 dmesg khong co loi"
+echo "--- dmesg day du ---"
+dmesg
+echo "--- het dmesg ---"
 
 if [ $FAIL = 0 ]; then echo "=== TAT CA PASS ==="; else echo "=== CO TEST FAIL ==="; fi
 exit $FAIL
