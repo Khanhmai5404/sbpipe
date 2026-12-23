@@ -1,0 +1,41 @@
+7.0.0-56-generic
+make -C /lib/modules/7.0.0-56-generic/build M=/home/khanhmai/sbpipe/sbpipe-final modules ccflags-y="-Wall -Werror -DSBPIPE_BUG_NOLOCK"
+make[1]: Entering directory '/usr/src/linux-headers-7.0.0-56-generic'
+make[2]: Entering directory '/home/khanhmai/sbpipe/sbpipe-final'
+warning: the compiler differs from the one used to build the kernel
+  The kernel was built by: x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+  You are using:           gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+warning: pahole version differs from the one used to build the kernel
+  The kernel was built with: 125
+  You are using:             0
+  CC [M]  sbpipe.o
+  MODPOST Module.symvers
+  CC [M]  sbpipe.mod.o
+  CC [M]  .module-common.o
+  LD [M]  sbpipe.ko
+  BTF [M] sbpipe.ko
+Skipping BTF generation for sbpipe.ko due to unavailability of vmlinux
+make[2]: Leaving directory '/home/khanhmai/sbpipe/sbpipe-final'
+make[1]: Leaving directory '/usr/src/linux-headers-7.0.0-56-generic'
+  FAIL: qua thoi gian (treo)
+[ 3322.284270] CR2: 000074555ccf4c20 CR3: 000000004af13002 CR4: 00000000000706f0
+[ 3322.284272] Call Trace:
+[ 3322.284273]  <TASK>
+[ 3322.284273]  ? default_idle+0x9/0x30
+[ 3322.284276]  arch_cpu_idle+0x9/0x10
+[ 3322.284278]  default_idle_call+0x33/0x120
+[ 3322.284279]  cpuidle_idle_call+0x117/0x200
+[ 3322.284312]  do_idle+0x90/0xf0
+[ 3322.284314]  cpu_startup_entry+0x29/0x30
+[ 3322.284315]  rest_init+0xde/0x100
+[ 3322.284316]  start_kernel+0x40b/0x510
+[ 3322.284429]  x86_64_start_reservations+0x18/0x30
+[ 3322.284447]  x86_64_start_kernel+0x106/0x150
+[ 3322.284449]  ? soft_restart_cpu+0x14/0x14
+[ 3322.284464]  common_startup_64+0x13e/0x141
+[ 3322.284466]  </TASK>
+[ 3322.284467] Sending NMI from CPU 0 to CPUs 3:
+[ 3332.289624] nmi_backtrace_stall_check: CPU 3: NMIs are not reaching exc_nmi() handler (CPU was never in an NMI handler function)
+[ 3332.289628] nmi_backtrace_stall_check: last activity: 1733419 jiffies ago.
+[ 3332.354245] sbpipe: unloaded
+Da phat hien loi (dung mong doi)
