@@ -1,0 +1,144 @@
+7.0.0-56-generic
+make -C /lib/modules/7.0.0-56-generic/build M=/home/khanhmai/sbpipe/sbpipe-final modules
+make[1]: Entering directory '/usr/src/linux-headers-7.0.0-56-generic'
+make[2]: Entering directory '/home/khanhmai/sbpipe/sbpipe-final'
+warning: the compiler differs from the one used to build the kernel
+  The kernel was built by: x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+  You are using:           gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+warning: pahole version differs from the one used to build the kernel
+  The kernel was built with: 125
+  You are using:             0
+  CC [M]  sbpipe.o
+  MODPOST Module.symvers
+  CC [M]  sbpipe.mod.o
+  CC [M]  .module-common.o
+  LD [M]  sbpipe.ko
+  BTF [M] sbpipe.ko
+Skipping BTF generation for sbpipe.ko due to unavailability of vmlinux
+make[2]: Leaving directory '/home/khanhmai/sbpipe/sbpipe-final'
+make[1]: Leaving directory '/usr/src/linux-headers-7.0.0-56-generic'
+PASS TC01 ghi/doc co ban
+PASS TC02 EOF khi het writer
+PASS TC03 O_NONBLOCK rong/day
+PASS TC04 blocking read/write
+PASS TC05 ngat bang signal
+PASS TC06 lseek tra ESPIPE
+PASS TC07 poll
+PASS TC08 hai thiet bi doc lap
+PASS TC09 EFAULT khong doi buffer
+PASS TC10 truyen 1 MiB
+PASS TC17 doc/ghi mot phan
+  65 giay: gui=40924442, nhan=40924442, hong=0, trung=0
+PASS TC11 stress 4 writer + 4 reader, 65 giay
+So test FAIL: 0
+PASS TC12 rmmod bi tu choi khi file dang mo
+PASS TC13 rmmod sau khi dong
+PASS TC14 tu choi capacity < 64
+PASS TC15 nap/go 50 lan
+PASS TC16 dmesg khong co loi
+--- dmesg day du ---
+[ 2998.578440] sbpipe: loaded, major=239 capacity=4096
+[ 3064.563084] sbpipe: unloaded
+[ 3064.594396] sbpipe: capacity phai >= 64
+[ 3064.646693] sbpipe: loaded, major=239 capacity=4096
+[ 3064.651587] sbpipe: unloaded
+[ 3064.675063] sbpipe: loaded, major=239 capacity=4096
+[ 3064.679525] sbpipe: unloaded
+[ 3064.704564] sbpipe: loaded, major=239 capacity=4096
+[ 3064.708196] sbpipe: unloaded
+[ 3064.729549] sbpipe: loaded, major=239 capacity=4096
+[ 3064.733012] sbpipe: unloaded
+[ 3064.758537] sbpipe: loaded, major=239 capacity=4096
+[ 3064.762058] sbpipe: unloaded
+[ 3064.783993] sbpipe: loaded, major=239 capacity=4096
+[ 3064.788483] sbpipe: unloaded
+[ 3064.823536] sbpipe: loaded, major=239 capacity=4096
+[ 3064.827370] sbpipe: unloaded
+[ 3064.850876] sbpipe: loaded, major=239 capacity=4096
+[ 3064.854435] sbpipe: unloaded
+[ 3064.883195] sbpipe: loaded, major=239 capacity=4096
+[ 3064.886361] sbpipe: unloaded
+[ 3064.904043] sbpipe: loaded, major=239 capacity=4096
+[ 3064.908052] sbpipe: unloaded
+[ 3064.937798] sbpipe: loaded, major=239 capacity=4096
+[ 3064.941029] sbpipe: unloaded
+[ 3064.968475] sbpipe: loaded, major=239 capacity=4096
+[ 3064.971930] sbpipe: unloaded
+[ 3064.992147] sbpipe: loaded, major=239 capacity=4096
+[ 3064.996799] sbpipe: unloaded
+[ 3065.020776] sbpipe: loaded, major=239 capacity=4096
+[ 3065.025179] sbpipe: unloaded
+[ 3065.051570] sbpipe: loaded, major=239 capacity=4096
+[ 3065.054785] sbpipe: unloaded
+[ 3065.073388] sbpipe: loaded, major=239 capacity=4096
+[ 3065.076280] sbpipe: unloaded
+[ 3065.101532] sbpipe: loaded, major=239 capacity=4096
+[ 3065.105964] sbpipe: unloaded
+[ 3065.122863] sbpipe: loaded, major=239 capacity=4096
+[ 3065.126753] sbpipe: unloaded
+[ 3065.150895] sbpipe: loaded, major=239 capacity=4096
+[ 3065.155201] sbpipe: unloaded
+[ 3065.176620] sbpipe: loaded, major=239 capacity=4096
+[ 3065.181814] sbpipe: unloaded
+[ 3065.204924] sbpipe: loaded, major=239 capacity=4096
+[ 3065.210062] sbpipe: unloaded
+[ 3065.236744] sbpipe: loaded, major=239 capacity=4096
+[ 3065.241656] sbpipe: unloaded
+[ 3065.272190] sbpipe: loaded, major=239 capacity=4096
+[ 3065.275850] sbpipe: unloaded
+[ 3065.299624] sbpipe: loaded, major=239 capacity=4096
+[ 3065.303201] sbpipe: unloaded
+[ 3065.325658] sbpipe: loaded, major=239 capacity=4096
+[ 3065.329789] sbpipe: unloaded
+[ 3065.363974] sbpipe: loaded, major=239 capacity=4096
+[ 3065.367974] sbpipe: unloaded
+[ 3065.385682] sbpipe: loaded, major=239 capacity=4096
+[ 3065.391128] sbpipe: unloaded
+[ 3065.415524] sbpipe: loaded, major=239 capacity=4096
+[ 3065.419716] sbpipe: unloaded
+[ 3065.453796] sbpipe: loaded, major=239 capacity=4096
+[ 3065.460207] sbpipe: unloaded
+[ 3065.485590] sbpipe: loaded, major=239 capacity=4096
+[ 3065.491590] sbpipe: unloaded
+[ 3065.531383] sbpipe: loaded, major=239 capacity=4096
+[ 3065.537186] sbpipe: unloaded
+[ 3065.556383] sbpipe: loaded, major=239 capacity=4096
+[ 3065.559945] sbpipe: unloaded
+[ 3065.580596] sbpipe: loaded, major=239 capacity=4096
+[ 3065.584903] sbpipe: unloaded
+[ 3065.613621] sbpipe: loaded, major=239 capacity=4096
+[ 3065.618535] sbpipe: unloaded
+[ 3065.653577] sbpipe: loaded, major=239 capacity=4096
+[ 3065.658917] sbpipe: unloaded
+[ 3065.696095] sbpipe: loaded, major=239 capacity=4096
+[ 3065.699784] sbpipe: unloaded
+[ 3065.737947] sbpipe: loaded, major=239 capacity=4096
+[ 3065.742133] sbpipe: unloaded
+[ 3065.766291] sbpipe: loaded, major=239 capacity=4096
+[ 3065.770069] sbpipe: unloaded
+[ 3065.811373] sbpipe: loaded, major=239 capacity=4096
+[ 3065.817513] sbpipe: unloaded
+[ 3065.841612] sbpipe: loaded, major=239 capacity=4096
+[ 3065.845897] sbpipe: unloaded
+[ 3065.871487] sbpipe: loaded, major=239 capacity=4096
+[ 3065.875496] sbpipe: unloaded
+[ 3065.894333] sbpipe: loaded, major=239 capacity=4096
+[ 3065.898512] sbpipe: unloaded
+[ 3065.916189] sbpipe: loaded, major=239 capacity=4096
+[ 3065.919470] sbpipe: unloaded
+[ 3065.937006] sbpipe: loaded, major=239 capacity=4096
+[ 3065.940022] sbpipe: unloaded
+[ 3065.963895] sbpipe: loaded, major=239 capacity=4096
+[ 3065.967719] sbpipe: unloaded
+[ 3065.989933] sbpipe: loaded, major=239 capacity=4096
+[ 3065.993583] sbpipe: unloaded
+[ 3066.015846] sbpipe: loaded, major=239 capacity=4096
+[ 3066.019490] sbpipe: unloaded
+[ 3066.037709] sbpipe: loaded, major=239 capacity=4096
+[ 3066.040895] sbpipe: unloaded
+[ 3066.057347] sbpipe: loaded, major=239 capacity=4096
+[ 3066.061001] sbpipe: unloaded
+[ 3066.084741] sbpipe: loaded, major=239 capacity=4096
+[ 3066.088696] sbpipe: unloaded
+--- het dmesg ---
+=== TAT CA PASS ===
