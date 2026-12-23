@@ -11,7 +11,9 @@ Ubuntu x86-64 và các gói: `build-essential linux-headers-$(uname -r)`.
     sudo rmmod sbpipe
 
 ## Kiểm thử
-    sudo ./tests/run_tests.sh        # bản đúng
-    sudo ./tests/run_tests.sh bug    # bản bỏ lock, mong đợi phát hiện lỗi
+    sudo bash tests/run_tests.sh     # bản đúng
+    sudo bash tests/run_tests.sh bug # bản bỏ lock, mong đợi phát hiện lỗi
 
 Danh sách ca kiểm thử: `docs/TESTCASES.md`.
+
+Log các lần chạy: `docs/logs/`.
