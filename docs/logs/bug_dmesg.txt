@@ -1,0 +1,453 @@
+[ 3137.340455] sbpipe: loaded, major=239 capacity=4096
+[ 3216.538267] watchdog: BUG: soft lockup - CPU#2 stuck for 48s! [test_sbpipe:7312]
+[ 3216.538291] Modules linked in: sbpipe(OE) snd_seq_dummy snd_hrtimer qrtr snd_intel8x0 snd_ac97_codec ac97_bus intel_rapl_msr intel_rapl_common snd_pcm snd_seq_midi intel_uncore_frequency_common snd_seq_midi_event intel_pmc_core pmt_telemetry pmt_discovery pmt_class intel_pmc_ssram_telemetry intel_vsec snd_rawmidi ghash_clmulni_intel snd_seq binfmt_misc snd_seq_device aesni_intel snd_timer snd rapl vmwgfx drm_ttm_helper i2c_piix4 soundcore joydev vboxguest ttm i2c_smbus input_leds serio_raw mac_hid sch_fq_codel msr parport_pc ppdev lp parport efi_pstore nfnetlink dmi_sysfs ip_tables x_tables autofs4 hid_generic vga16fb usbhid hid vgastate psmouse video wmi ahci e1000 libahci pata_acpi [last unloaded: sbpipe(OE)]
+[ 3216.538413] CPU: 2 UID: 0 PID: 7312 Comm: test_sbpipe Tainted: G           OEL      7.0.0-56-generic #56~24.04.1-Ubuntu PREEMPT(lazy) 
+[ 3216.538429] Tainted: [O]=OOT_MODULE, [E]=UNSIGNED_MODULE, [L]=SOFTLOCKUP
+[ 3216.538430] Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+[ 3216.538431] RIP: 0033:0x5a4bde2138b2
+[ 3216.538486] Code: 40 48 8d 54 24 45 48 8d b4 24 80 00 00 00 41 0f af c4 89 7c 24 41 8d 44 38 05 29 d0 0f 1f 40 00 8d 0c 10 48 83 c2 01 88 4a ff <48> 39 d6 75 f1 48 8b 03 48 8b 53 08 48 33 44 24 40 48 33 54 24 48
+[ 3216.538487] RSP: 002b:00007cb6ec3f8e20 EFLAGS: 00010206
+[ 3216.538511] RAX: 00000000156fd42c RBX: 00007cb6ec3f8e20 RCX: 0000000001af62c0
+[ 3216.538524] RDX: 00007cb6ec3f8e95 RSI: 00007cb6ec3f8ea0 RDI: 0000000001af624f
+[ 3216.538525] RBP: 0000000000000009 R08: 0000000000000001 R09: 00007cb6ec3f96c0
+[ 3216.538525] R10: 0000000000000008 R11: 0000000000000246 R12: 000000000000003d
+[ 3216.538526] R13: ffffffffffffff88 R14: 0000000000000000 R15: 00007ffeec8af120
+[ 3216.538527] FS:  00007cb6ec3f96c0 GS:  0000000000000000
+[ 3216.538528] watchdog: BUG: soft lockup - CPU#0 stuck for 48s! [test_sbpipe:7311]
+[ 3216.538531] Modules linked in: sbpipe(OE) snd_seq_dummy snd_hrtimer qrtr snd_intel8x0 snd_ac97_codec ac97_bus intel_rapl_msr intel_rapl_common snd_pcm snd_seq_midi intel_uncore_frequency_common snd_seq_midi_event intel_pmc_core pmt_telemetry pmt_discovery pmt_class intel_pmc_ssram_telemetry intel_vsec snd_rawmidi ghash_clmulni_intel snd_seq binfmt_misc snd_seq_device aesni_intel snd_timer snd rapl vmwgfx drm_ttm_helper i2c_piix4 soundcore joydev vboxguest ttm i2c_smbus input_leds serio_raw mac_hid sch_fq_codel msr parport_pc ppdev lp parport efi_pstore nfnetlink dmi_sysfs ip_tables x_tables autofs4 hid_generic vga16fb usbhid hid vgastate psmouse video wmi ahci e1000 libahci pata_acpi [last unloaded: sbpipe(OE)]
+[ 3216.538549] CPU: 0 UID: 0 PID: 7311 Comm: test_sbpipe Tainted: G           OEL      7.0.0-56-generic #56~24.04.1-Ubuntu PREEMPT(lazy) 
+[ 3216.538551] Tainted: [O]=OOT_MODULE, [E]=UNSIGNED_MODULE, [L]=SOFTLOCKUP
+[ 3216.538552] Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+[ 3216.538552] RIP: 0010:do_syscall_64+0x52/0x5a0
+[ 3216.538705] Code: 25 f0 03 00 00 48 83 c0 0f 25 f8 07 00 00 48 29 c4 48 8d 44 24 0f 48 83 e0 f0 0f 1f 44 00 00 0f 1f 44 00 00 fb 0f 1f 44 00 00 <4d> 8b 6c 24 08 41 f6 c5 bf 74 56 41 f6 c5 20 0f 85 a5 02 00 00 41
+[ 3216.538706] RSP: 0018:ffffc93cc2cffbc8 EFLAGS: 00010282
+[ 3216.538707] RAX: ffffc93cc2cffbd0 RBX: ffffc93cc2cfff48 RCX: 0000000000000000
+[ 3216.538708] RDX: 0000000000000000 RSI: 0000000000000000 RDI: ffffc93cc2cfff48
+[ 3216.538709] RBP: ffffc93cc2cfff38 R08: 0000000000000000 R09: 0000000000000000
+[ 3216.538709] R10: 0000000000000000 R11: 0000000000000000 R12: ffff8904520d5500
+[ 3216.538710] R13: 0000000000000000 R14: 0000000000000000 R15: 0000000000000000
+[ 3216.538710] FS:  00007cb6ecbfa6c0(0000) GS:ffff8905b5dda000(0000) knlGS:0000000000000000
+[ 3216.538711] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[ 3216.538711] CR2: 00007455875ebc20 CR3: 000000002f393002 CR4: 00000000000706f0
+[ 3216.538713] Call Trace:
+[ 3216.538727]  <TASK>
+[ 3216.538741]  ? _raw_spin_unlock_irqrestore+0x11/0x60
+[ 3216.538766]  ? __wake_up+0x45/0x70
+[ 3216.538896]  ? vfs_read+0x173/0x390
+[ 3216.539028]  ? vfs_read+0x173/0x390
+[ 3216.539038]  ? aa_file_perm+0x1af/0x3c0
+[ 3216.539236]  ? _raw_spin_unlock_irqrestore+0x11/0x60
+[ 3216.539237]  ? __wake_up+0x45/0x70
+[ 3216.539240]  ? vfs_read+0x173/0x390
+[ 3216.539242]  ? vfs_read+0x173/0x390
+[ 3216.539244]  ? ksys_read+0xdb/0xf0
+[ 3216.539246]  ? ksys_read+0xdb/0xf0
+[ 3216.539247]  ? arch_exit_to_user_mode_prepare.isra.0+0xd/0xe0
+[ 3216.539298]  ? do_syscall_64+0x116/0x5a0
+[ 3216.539299]  ? do_syscall_64+0x116/0x5a0
+[ 3216.539300]  ? arch_exit_to_user_mode_prepare.isra.0+0xd/0xe0
+[ 3216.539301]  ? do_syscall_64+0x116/0x5a0
+[ 3216.539302]  ? do_syscall_64+0x116/0x5a0
+[ 3216.539311]  ? do_syscall_64+0x116/0x5a0
+[ 3216.539334]  ? clear_bhb_loop+0x70/0xc0
+[ 3216.539361]  entry_SYSCALL_64_after_hwframe+0x76/0x7e
+[ 3216.539362] RIP: 0033:0x7cb6f551b9aa
+[ 3216.539364] Code: 55 48 89 e5 48 83 ec 20 48 89 55 e8 48 89 75 f0 89 7d f8 e8 88 c9 f7 ff 48 8b 55 e8 48 8b 75 f0 41 89 c0 8b 7d f8 31 c0 0f 05 <48> 3d 00 f0 ff ff 77 2e 44 89 c7 48 89 45 f8 e8 e2 c9 f7 ff 48 8b
+[ 3216.539364] RSP: 002b:00007cb6ecbf9df0 EFLAGS: 00000246 ORIG_RAX: 0000000000000000
+[ 3216.539366] RAX: ffffffffffffffda RBX: 00007cb6ecbf9e20 RCX: 00007cb6f551b9aa
+[ 3216.539366] RDX: 0000000000000040 RSI: 00007cb6ecbf9e20 RDI: 0000000000000008
+[ 3216.539367] RBP: 00007cb6ecbf9e10 R08: 0000000000000000 R09: 00007cb6ecbfa6c0
+[ 3216.539367] R10: 0000000000000008 R11: 0000000000000246 R12: 000000000000003d
+[ 3216.539378] R13: ffffffffffffff88 R14: 0000000000000000 R15: 00007ffeec8af120
+[ 3216.539410]  </TASK>
+[ 3216.539411] watchdog: BUG: soft lockup - CPU#1 stuck for 48s! [NetworkManager:1571]
+[ 3216.539414] Modules linked in: sbpipe(OE) snd_seq_dummy snd_hrtimer qrtr snd_intel8x0 snd_ac97_codec ac97_bus intel_rapl_msr intel_rapl_common snd_pcm snd_seq_midi intel_uncore_frequency_common snd_seq_midi_event intel_pmc_core pmt_telemetry pmt_discovery pmt_class intel_pmc_ssram_telemetry intel_vsec snd_rawmidi ghash_clmulni_intel snd_seq binfmt_misc snd_seq_device aesni_intel snd_timer snd rapl vmwgfx drm_ttm_helper i2c_piix4 soundcore joydev vboxguest ttm i2c_smbus input_leds serio_raw mac_hid sch_fq_codel msr parport_pc ppdev lp parport efi_pstore nfnetlink dmi_sysfs ip_tables x_tables autofs4 hid_generic vga16fb usbhid hid vgastate psmouse video wmi ahci e1000 libahci pata_acpi [last unloaded: sbpipe(OE)]
+[ 3216.539431] CPU: 1 UID: 0 PID: 1571 Comm: NetworkManager Tainted: G           OEL      7.0.0-56-generic #56~24.04.1-Ubuntu PREEMPT(lazy) 
+[ 3216.539433] Tainted: [O]=OOT_MODULE, [E]=UNSIGNED_MODULE, [L]=SOFTLOCKUP
+[ 3216.539434] Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+[ 3216.539435] RIP: 0010:finish_task_switch.isra.0+0x9b/0x2f0
+[ 3216.539501] Code: 44 24 34 00 00 00 00 0f 1f 44 00 00 4c 8b bb 18 0e 00 00 4d 85 ff 0f 85 be 00 00 00 48 89 df e8 0b f2 ff ff fb 0f 1f 44 00 00 <41> f6 45 2f 20 0f 85 97 01 00 00 66 90 4d 85 f6 74 17 4d 3b b5 78
+[ 3216.539502] RSP: 0018:ffffc93cc297b6a0 EFLAGS: 00010246
+[ 3216.539504] RAX: 0000000000000000 RBX: ffff89055bcb3540 RCX: 0000000000000000
+[ 3216.539504] RDX: 0000000000000000 RSI: 0000000000000000 RDI: 0000000000000000
+[ 3216.539505] RBP: ffffc93cc297b6d0 R08: 0000000000000000 R09: 0000000000000000
+[ 3216.539515] R10: 0000000000000000 R11: 0000000000000000 R12: ffff890476e52a80
+[ 3216.539516] R13: ffff89044ad10000 R14: 0000000000000000 R15: 0000000000000000
+[ 3216.539516] FS:  000079aab3d1c580(0000) GS:ffff8905b5e5a000(0000) knlGS:0000000000000000
+[ 3216.539517] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[ 3216.539518] CR2: 00007cb6f175c001 CR3: 000000000b7cc005 CR4: 00000000000706f0
+[ 3216.539519] Call Trace:
+[ 3216.539520]  <TASK>
+[ 3216.539522]  __schedule+0x2bd/0x640
+[ 3216.539525]  schedule+0x27/0xb0
+[ 3216.539527]  schedule_hrtimeout_range_clock+0xd3/0x120
+[ 3216.539528]  ? __pfx_hrtimer_wakeup+0x10/0x10
+[ 3216.539585]  schedule_hrtimeout_range+0x13/0x30
+[ 3216.539586]  poll_schedule_timeout.constprop.0+0x41/0x90
+[ 3216.539605]  do_poll.constprop.0+0x2f1/0x370
+[ 3216.539607]  do_sys_poll+0x19f/0x280
+[ 3216.539610]  ? __pfx_pollwake+0x10/0x10
+[ 3216.539612]  ? __pfx_pollwake+0x10/0x10
+[ 3216.539614]  ? __pfx_pollwake+0x10/0x10
+[ 3216.539615]  ? __pfx_pollwake+0x10/0x10
+[ 3216.539617]  ? __pfx_pollwake+0x10/0x10
+[ 3216.539619]  ? __pfx_pollwake+0x10/0x10
+[ 3216.539621]  ? __pfx_pollwake+0x10/0x10
+[ 3216.539622]  ? __pfx_pollwake+0x10/0x10
+[ 3216.539624]  ? __pfx_pollwake+0x10/0x10
+[ 3216.539626]  __x64_sys_poll+0xc6/0x150
+[ 3216.539628]  x64_sys_call+0x16a9/0x26e0
+[ 3216.539629]  do_syscall_64+0xd9/0x5a0
+[ 3216.539630]  ? __task_pid_nr_ns+0x68/0x100
+[ 3216.539671]  ? arch_exit_to_user_mode_prepare.isra.0+0xd/0xe0
+[ 3216.539672]  ? do_syscall_64+0x116/0x5a0
+[ 3216.539674]  ? ksys_read+0xdb/0xf0
+[ 3216.539676]  ? arch_exit_to_user_mode_prepare.isra.0+0xd/0xe0
+[ 3216.539677]  ? do_syscall_64+0x116/0x5a0
+[ 3216.539678]  ? do_syscall_64+0x116/0x5a0
+[ 3216.539679]  ? do_epoll_wait+0xa3/0xd0
+[ 3216.539732]  ? __x64_sys_epoll_wait+0x6e/0x110
+[ 3216.539734]  ? __task_pid_nr_ns+0x68/0x100
+[ 3216.539744]  ? arch_exit_to_user_mode_prepare.isra.0+0xd/0xe0
+[ 3216.539745]  ? do_syscall_64+0x116/0x5a0
+[ 3216.539746]  ? arch_exit_to_user_mode_prepare.isra.0+0xc3/0xe0
+[ 3216.539747]  ? do_syscall_64+0x116/0x5a0
+[ 3216.539748]  ? do_syscall_64+0x116/0x5a0
+[ 3216.539749]  ? clear_bhb_loop+0x70/0xc0
+[ 3216.539751]  entry_SYSCALL_64_after_hwframe+0x76/0x7e
+[ 3216.539752] RIP: 0033:0x79aab491b3dd
+[ 3216.539754] Code: e5 48 83 ec 20 89 55 ec 48 89 75 f0 48 89 7d f8 e8 58 cf f7 ff 8b 55 ec 48 8b 75 f0 41 89 c0 48 8b 7d f8 b8 07 00 00 00 0f 05 <48> 3d 00 f0 ff ff 77 2b 44 89 c7 89 45 f8 e8 b0 cf f7 ff 8b 45 f8
+[ 3216.539764] RSP: 002b:00007ffc62907220 EFLAGS: 00000293 ORIG_RAX: 0000000000000007
+[ 3216.539765] RAX: ffffffffffffffda RBX: 00005948bbb31380 RCX: 000079aab491b3dd
+[ 3216.539766] RDX: 00000000000294a7 RSI: 000000000000000a RDI: 00005948bbbcf3a0
+[ 3216.539766] RBP: 00007ffc62907240 R08: 0000000000000000 R09: 000000007fffffff
+[ 3216.539767] R10: 00005948bbb31380 R11: 0000000000000293 R12: 000000007fffffff
+[ 3216.539767] R13: 000079aab4b1bc80 R14: 000000000000000a R15: 00005948bbbcf3a0
+[ 3216.539769]  </TASK>
+[ 3216.539770] watchdog: BUG: soft lockup - CPU#3 stuck for 48s! [test_sbpipe:7313]
+[ 3216.539773] Modules linked in: sbpipe(OE) snd_seq_dummy snd_hrtimer qrtr snd_intel8x0 snd_ac97_codec ac97_bus intel_rapl_msr intel_rapl_common snd_pcm snd_seq_midi intel_uncore_frequency_common snd_seq_midi_event intel_pmc_core pmt_telemetry pmt_discovery pmt_class intel_pmc_ssram_telemetry intel_vsec snd_rawmidi ghash_clmulni_intel snd_seq binfmt_misc snd_seq_device aesni_intel snd_timer snd rapl vmwgfx drm_ttm_helper i2c_piix4 soundcore joydev vboxguest ttm i2c_smbus input_leds serio_raw mac_hid sch_fq_codel msr parport_pc ppdev lp parport efi_pstore nfnetlink dmi_sysfs ip_tables x_tables autofs4 hid_generic vga16fb usbhid hid vgastate psmouse video wmi ahci e1000 libahci pata_acpi [last unloaded: sbpipe(OE)]
+[ 3216.539790] CPU: 3 UID: 0 PID: 7313 Comm: test_sbpipe Tainted: G           OEL      7.0.0-56-generic #56~24.04.1-Ubuntu PREEMPT(lazy) 
+[ 3216.539792] Tainted: [O]=OOT_MODULE, [E]=UNSIGNED_MODULE, [L]=SOFTLOCKUP
+[ 3216.539792] Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+[ 3216.539793] RIP: 0010:do_syscall_64+0x52/0x5a0
+[ 3216.539796] Code: 25 f0 03 00 00 48 83 c0 0f 25 f8 07 00 00 48 29 c4 48 8d 44 24 0f 48 83 e0 f0 0f 1f 44 00 00 0f 1f 44 00 00 fb 0f 1f 44 00 00 <4d> 8b 6c 24 08 41 f6 c5 bf 74 56 41 f6 c5 20 0f 85 a5 02 00 00 41
+[ 3216.539797] RSP: 0018:ffffc93cc10a3d78 EFLAGS: 00010282
+[ 3216.539798] RAX: ffffc93cc10a3d80 RBX: ffffc93cc10a3f48 RCX: 0000000000000000
+[ 3216.539799] RDX: 0000000000000000 RSI: 0000000000000000 RDI: ffffc93cc10a3f48
+[ 3216.539799] RBP: ffffc93cc10a3f38 R08: 0000000000000000 R09: 0000000000000000
+[ 3216.539800] R10: 0000000000000000 R11: 0000000000000000 R12: ffff89044acf8000
+[ 3216.539800] R13: 0000000000000000 R14: 0000000000000000 R15: 0000000000000000
+[ 3216.539801] FS:  00007cb6ebbf86c0(0000) GS:ffff8905b5f5a000(0000) knlGS:0000000000000000
+[ 3216.539802] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[ 3216.539802] CR2: 00007cb6ed6b3000 CR3: 000000002f393002 CR4: 00000000000706f0
+[ 3216.539804] Call Trace:
+[ 3216.539805]  <TASK>
+[ 3216.539806]  ? vfs_read+0x173/0x390
+[ 3216.539809]  ? vfs_read+0x173/0x390
+[ 3216.539831]  ? ksys_read+0xdb/0xf0
+[ 3216.539833]  ? ksys_read+0xdb/0xf0
+[ 3216.539835]  ? arch_exit_to_user_mode_prepare.isra.0+0xd/0xe0
+[ 3216.539836]  ? do_syscall_64+0x116/0x5a0
+[ 3216.539838]  ? arch_exit_to_user_mode_prepare.isra.0+0xd/0xe0
+[ 3216.539839]  ? do_syscall_64+0x116/0x5a0
+[ 3216.539840]  ? clear_bhb_loop+0x70/0xc0
+[ 3216.539841]  entry_SYSCALL_64_after_hwframe+0x76/0x7e
+[ 3216.539842] RIP: 0033:0x7cb6f551b9aa
+[ 3216.539844] Code: 55 48 89 e5 48 83 ec 20 48 89 55 e8 48 89 75 f0 89 7d f8 e8 88 c9 f7 ff 48 8b 55 e8 48 8b 75 f0 41 89 c0 8b 7d f8 31 c0 0f 05 <48> 3d 00 f0 ff ff 77 2e 44 89 c7 48 89 45 f8 e8 e2 c9 f7 ff 48 8b
+[ 3216.539844] RSP: 002b:00007cb6ebbf7df0 EFLAGS: 00000246 ORIG_RAX: 0000000000000000
+[ 3216.539845] RAX: ffffffffffffffda RBX: 00007cb6ebbf7e20 RCX: 00007cb6f551b9aa
+[ 3216.539846] RDX: 0000000000000040 RSI: 00007cb6ebbf7e20 RDI: 000000000000000a
+[ 3216.539847] RBP: 00007cb6ebbf7e10 R08: 0000000000000000 R09: 00007cb6ebbf86c0
+[ 3216.539847] R10: 0000000000000008 R11: 0000000000000246 R12: 000000000000003d
+[ 3216.539848] R13: ffffffffffffff88 R14: 0000000000000000 R15: 00007ffeec8af120
+[ 3216.539849]  </TASK>
+[ 3322.282773] rcu: INFO: rcu_preempt self-detected stall on CPU
+[ 3322.282858] rcu: 	0-...!: (1 ticks this GP) idle=698c/0/0x1 softirq=111610/111610 fqs=0
+[ 3322.282862] rcu: 	(t=105547 jiffies g=215261 q=22 ncpus=4)
+[ 3322.282864] rcu: rcu_preempt kthread timer wakeup didn't happen for 105544 jiffies! g215261 f0x0 RCU_GP_WAIT_FQS(5) ->state=0x402
+[ 3322.282886] rcu: 	Possible timer handling issue on cpu=2 timer-softirq=13564
+[ 3322.282899] rcu: rcu_preempt kthread starved for 105547 jiffies! g215261 f0x0 RCU_GP_WAIT_FQS(5) ->state=0x402 ->cpu=2
+[ 3322.282900] rcu: 	Unless rcu_preempt kthread gets sufficient CPU time, OOM is now expected behavior.
+[ 3322.282901] rcu: RCU grace-period kthread stack dump:
+[ 3322.282902] watchdog: BUG: soft lockup - CPU#2 stuck for 99s! [test_sbpipe:7310]
+[ 3322.282905] Modules linked in: sbpipe(OE) snd_seq_dummy snd_hrtimer qrtr snd_intel8x0 snd_ac97_codec ac97_bus intel_rapl_msr intel_rapl_common snd_pcm snd_seq_midi intel_uncore_frequency_common snd_seq_midi_event intel_pmc_core pmt_telemetry pmt_discovery pmt_class intel_pmc_ssram_telemetry intel_vsec snd_rawmidi ghash_clmulni_intel snd_seq binfmt_misc snd_seq_device aesni_intel snd_timer snd rapl vmwgfx drm_ttm_helper i2c_piix4 soundcore joydev vboxguest ttm i2c_smbus input_leds serio_raw mac_hid sch_fq_codel msr parport_pc ppdev lp parport efi_pstore nfnetlink dmi_sysfs ip_tables x_tables autofs4 hid_generic vga16fb usbhid hid vgastate psmouse video wmi ahci e1000 libahci pata_acpi [last unloaded: sbpipe(OE)]
+[ 3322.282943] task:rcu_preempt     state:I
+[ 3322.282945] CPU: 2 UID: 0 PID: 7310 Comm: test_sbpipe Tainted: G           OEL      7.0.0-56-generic #56~24.04.1-Ubuntu PREEMPT(lazy) 
+[ 3322.282948] Tainted: [O]=OOT_MODULE, [E]=UNSIGNED_MODULE, [L]=SOFTLOCKUP
+[ 3322.282949] Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+[ 3322.282950] RIP: 0010:_raw_spin_unlock_irqrestore+0x21/0x60
+[ 3322.282945]  stack:0     pid:15    tgid:15    ppid:2      task_flags:0x208040 flags:0x00080000
+[ 3322.282960] Code: 90 90 90 90 90 90 90 90 90 0f 1f 44 00 00 55 49 89 f0 48 89 e5 e8 9f 09 00 00 90 41 f7 c0 00 02 00 00 74 06 fb 0f 1f 44 00 00 <65> ff 0d a8 84 d8 01 74 13 5d 31 c0 31 d2 31 c9 31 f6 31 ff 45 31
+[ 3322.282961] RSP: 0018:ffffc93cc2e37d28 EFLAGS: 00010206
+[ 3322.282961] Call Trace:
+
+[ 3322.282964]  <TASK>
+[ 3322.282979] RAX: 0000000000000000 RBX: 0000000000000001 RCX: 0000000000000000
+[ 3322.282980] RDX: 0000000000000000 RSI: 0000000000000202 RDI: ffff8905446c0938
+[ 3322.282980] RBP: ffffc93cc2e37d28 R08: 0000000000000202 R09: 0000000000000000
+[ 3322.282981] R10: 0000000000000000 R11: 0000000000000000 R12: ffff8905446c0938
+[ 3322.282981] R13: 0000000000000001 R14: 0000000000000202 R15: 0000000000000000
+[ 3322.282979]  __schedule+0x2b5/0x640
+[ 3322.282982] FS:  00007cb6ed3fb6c0(0000) GS:ffff8905b5eda000(0000) knlGS:0000000000000000
+[ 3322.282983] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[ 3322.282984] CR2: 00007cb6ed6c2000 CR3: 000000002f393003 CR4: 00000000000706f0
+[ 3322.282985]  schedule+0x27/0xb0
+[ 3322.282986] Call Trace:
+[ 3322.282987]  <TASK>
+[ 3322.282987]  schedule_timeout+0x85/0x110
+[ 3322.282989]  __wake_up+0x45/0x70
+[ 3322.282989]  ? __pfx_process_timeout+0x10/0x10
+[ 3322.283007]  sbpipe_read+0x1cb/0x230 [sbpipe]
+[ 3322.282995]  rcu_gp_fqs_loop+0x104/0x4b0
+[ 3322.283026]  ? __pfx_rcu_gp_kthread+0x10/0x10
+[ 3322.283028]  rcu_gp_kthread+0xad/0x130
+[ 3322.283030]  kthread+0xfb/0x140
+[ 3322.283032]  ? __pfx_kthread+0x10/0x10
+[ 3322.283033]  ret_from_fork+0x1f8/0x2b0
+[ 3322.283081]  ? __pfx_kthread+0x10/0x10
+[ 3322.283009]  ? security_file_permission+0x61/0x170
+[ 3322.283082]  ret_from_fork_asm+0x1a/0x30
+[ 3322.283085]  </TASK>
+[ 3322.283086] rcu: Stack dump where RCU GP kthread last ran:
+[ 3322.283084]  ? rw_verify_area+0x57/0x190
+[ 3322.283088]  vfs_read+0xba/0x390
+[ 3322.283090]  ? ksys_read+0xdb/0xf0
+[ 3322.283092]  ksys_read+0xce/0xf0
+[ 3322.283093]  __x64_sys_read+0x19/0x30
+[ 3322.283095]  x64_sys_call+0x2554/0x26e0
+[ 3322.283096]  do_syscall_64+0xd9/0x5a0
+[ 3322.283098]  ? arch_exit_to_user_mode_prepare.isra.0+0xd/0xe0
+[ 3322.283104] Sending NMI from CPU 0 to CPUs 2:
+[ 3322.283109]  ? do_syscall_64+0x116/0x5a0
+[ 3322.283119]  ? do_syscall_64+0x116/0x5a0
+[ 3322.283120]  ? clear_bhb_loop+0x70/0xc0
+[ 3322.283123]  entry_SYSCALL_64_after_hwframe+0x76/0x7e
+[ 3322.283124] RIP: 0033:0x7cb6f551b9aa
+[ 3322.283126] Code: 55 48 89 e5 48 83 ec 20 48 89 55 e8 48 89 75 f0 89 7d f8 e8 88 c9 f7 ff 48 8b 55 e8 48 8b 75 f0 41 89 c0 8b 7d f8 31 c0 0f 05 <48> 3d 00 f0 ff ff 77 2e 44 89 c7 48 89 45 f8 e8 e2 c9 f7 ff 48 8b
+[ 3322.283136] RSP: 002b:00007cb6ed3fadf0 EFLAGS: 00000246 ORIG_RAX: 0000000000000000
+[ 3322.283137] RAX: ffffffffffffffda RBX: 00007cb6ed3fae20 RCX: 00007cb6f551b9aa
+[ 3322.283138] RDX: 0000000000000040 RSI: 00007cb6ed3fae20 RDI: 0000000000000007
+[ 3322.283138] RBP: 00007cb6ed3fae10 R08: 0000000000000000 R09: 00007cb6ed3fb6c0
+[ 3322.283139] R10: 0000000000000008 R11: 0000000000000246 R12: 000000000000003d
+[ 3322.283139] R13: ffffffffffffff88 R14: 0000000000000000 R15: 00007ffeec8af120
+[ 3322.283142]  </TASK>
+[ 3322.283232] NMI backtrace for cpu 2
+[ 3322.283234] CPU: 2 UID: 0 PID: 7310 Comm: test_sbpipe Tainted: G           OEL      7.0.0-56-generic #56~24.04.1-Ubuntu PREEMPT(lazy) 
+[ 3322.283236] Tainted: [O]=OOT_MODULE, [E]=UNSIGNED_MODULE, [L]=SOFTLOCKUP
+[ 3322.283236] Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+[ 3322.283237] RIP: 0010:default_send_IPI_single_phys+0x50/0x120
+[ 3322.283279] Code: c6 b4 e1 e3 a5 49 81 fd 00 20 00 00 0f 83 c7 00 00 00 4a 8b 04 ed e0 40 a4 a4 46 8b 2c 30 83 fb 02 74 5a 8b 04 25 00 d3 5f ff <f6> c4 10 0f 84 89 00 00 00 f3 90 8b 04 25 00 d3 5f ff f6 c4 10 75
+[ 3322.283280] RSP: 0018:ffffc93cc0134db8 EFLAGS: 00010006
+[ 3322.283281] RAX: 00000000000000fb RBX: 00000000000000fb RCX: 0000000000000000
+[ 3322.283282] RDX: ffffffffa2de861b RSI: 00000000000000fb RDI: 0000000000000000
+[ 3322.283282] RBP: ffffc93cc0134dd8 R08: 0000000000000000 R09: 0000000000000000
+[ 3322.283282] R10: 0000000000000000 R11: 0000000000000000 R12: 0000000000000002
+[ 3322.283283] R13: 0000000000000000 R14: ffffffffa5e3e1b4 R15: ffff89055bc33540
+[ 3322.283283] FS:  00007cb6ed3fb6c0(0000) GS:ffff8905b5eda000(0000) knlGS:0000000000000000
+[ 3322.283284] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[ 3322.283285] CR2: 00007cb6ed6c2000 CR3: 000000002f393003 CR4: 00000000000706f0
+[ 3322.283286] Call Trace:
+[ 3322.283286]  <IRQ>
+[ 3322.283295]  native_send_call_func_single_ipi+0x13/0x20
+[ 3322.283297]  __smp_call_single_queue+0x10f/0x190
+[ 3322.283332]  ? sched_clock_cpu+0x10/0x1e0
+[ 3322.283387]  ttwu_queue_wakelist+0x13b/0x1d0
+[ 3322.283389]  try_to_wake_up+0x1e2/0x760
+[ 3322.283407]  ? __pfx_hrtimer_wakeup+0x10/0x10
+[ 3322.283417]  wake_up_process+0x15/0x30
+[ 3322.283418]  hrtimer_wakeup+0x22/0x40
+[ 3322.283420]  __hrtimer_run_queues+0x107/0x270
+[ 3322.283421]  hrtimer_interrupt+0x104/0x260
+[ 3322.283423]  __sysvec_apic_timer_interrupt+0x56/0x160
+[ 3322.283425]  sysvec_apic_timer_interrupt+0x9b/0xc0
+[ 3322.283440]  </IRQ>
+[ 3322.283440]  <TASK>
+[ 3322.283441]  asm_sysvec_apic_timer_interrupt+0x1b/0x20
+[ 3322.283442] RIP: 0010:_raw_spin_unlock_irqrestore+0x21/0x60
+[ 3322.283444] Code: 90 90 90 90 90 90 90 90 90 0f 1f 44 00 00 55 49 89 f0 48 89 e5 e8 9f 09 00 00 90 41 f7 c0 00 02 00 00 74 06 fb 0f 1f 44 00 00 <65> ff 0d a8 84 d8 01 74 13 5d 31 c0 31 d2 31 c9 31 f6 31 ff 45 31
+[ 3322.283445] RSP: 0018:ffffc93cc2e37d28 EFLAGS: 00010206
+[ 3322.283446] RAX: 0000000000000000 RBX: 0000000000000001 RCX: 0000000000000000
+[ 3322.283446] RDX: 0000000000000000 RSI: 0000000000000202 RDI: ffff8905446c0938
+[ 3322.283447] RBP: ffffc93cc2e37d28 R08: 0000000000000202 R09: 0000000000000000
+[ 3322.283447] R10: 0000000000000000 R11: 0000000000000000 R12: ffff8905446c0938
+[ 3322.283448] R13: 0000000000000001 R14: 0000000000000202 R15: 0000000000000000
+[ 3322.283449]  ? _raw_spin_unlock_irqrestore+0x11/0x60
+[ 3322.283451]  __wake_up+0x45/0x70
+[ 3322.283455]  sbpipe_read+0x1cb/0x230 [sbpipe]
+[ 3322.283456]  ? security_file_permission+0x61/0x170
+[ 3322.283457]  ? rw_verify_area+0x57/0x190
+[ 3322.283460]  vfs_read+0xba/0x390
+[ 3322.283461]  ? ksys_read+0xdb/0xf0
+[ 3322.283464]  ksys_read+0xce/0xf0
+[ 3322.283465]  __x64_sys_read+0x19/0x30
+[ 3322.283467]  x64_sys_call+0x2554/0x26e0
+[ 3322.283468]  do_syscall_64+0xd9/0x5a0
+[ 3322.283469]  ? arch_exit_to_user_mode_prepare.isra.0+0xd/0xe0
+[ 3322.283471]  ? do_syscall_64+0x116/0x5a0
+[ 3322.283472]  ? do_syscall_64+0x116/0x5a0
+[ 3322.283473]  ? clear_bhb_loop+0x70/0xc0
+[ 3322.283474]  entry_SYSCALL_64_after_hwframe+0x76/0x7e
+[ 3322.283484] RIP: 0033:0x7cb6f551b9aa
+[ 3322.283485] Code: 55 48 89 e5 48 83 ec 20 48 89 55 e8 48 89 75 f0 89 7d f8 e8 88 c9 f7 ff 48 8b 55 e8 48 8b 75 f0 41 89 c0 8b 7d f8 31 c0 0f 05 <48> 3d 00 f0 ff ff 77 2e 44 89 c7 48 89 45 f8 e8 e2 c9 f7 ff 48 8b
+[ 3322.283485] RSP: 002b:00007cb6ed3fadf0 EFLAGS: 00000246 ORIG_RAX: 0000000000000000
+[ 3322.283486] RAX: ffffffffffffffda RBX: 00007cb6ed3fae20 RCX: 00007cb6f551b9aa
+[ 3322.283495] RDX: 0000000000000040 RSI: 00007cb6ed3fae20 RDI: 0000000000000007
+[ 3322.283495] RBP: 00007cb6ed3fae10 R08: 0000000000000000 R09: 00007cb6ed3fb6c0
+[ 3322.283496] R10: 0000000000000008 R11: 0000000000000246 R12: 000000000000003d
+[ 3322.283496] R13: ffffffffffffff88 R14: 0000000000000000 R15: 00007ffeec8af120
+[ 3322.283498]  </TASK>
+[ 3322.283590] watchdog: BUG: soft lockup - CPU#1 stuck for 99s! [test_sbpipe:7312]
+[ 3322.283593] Modules linked in: sbpipe(OE) snd_seq_dummy snd_hrtimer qrtr snd_intel8x0 snd_ac97_codec ac97_bus intel_rapl_msr intel_rapl_common snd_pcm snd_seq_midi intel_uncore_frequency_common snd_seq_midi_event intel_pmc_core pmt_telemetry pmt_discovery pmt_class intel_pmc_ssram_telemetry intel_vsec snd_rawmidi ghash_clmulni_intel snd_seq binfmt_misc snd_seq_device aesni_intel snd_timer snd rapl vmwgfx drm_ttm_helper i2c_piix4 soundcore joydev vboxguest ttm i2c_smbus input_leds serio_raw mac_hid sch_fq_codel msr parport_pc ppdev lp parport efi_pstore nfnetlink dmi_sysfs ip_tables x_tables autofs4 hid_generic vga16fb usbhid hid vgastate psmouse video wmi ahci e1000 libahci pata_acpi [last unloaded: sbpipe(OE)]
+[ 3322.283617] CPU: 1 UID: 0 PID: 7312 Comm: test_sbpipe Tainted: G           OEL      7.0.0-56-generic #56~24.04.1-Ubuntu PREEMPT(lazy) 
+[ 3322.283620] Tainted: [O]=OOT_MODULE, [E]=UNSIGNED_MODULE, [L]=SOFTLOCKUP
+[ 3322.283620] Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+[ 3322.283621] RIP: 0010:vfs_read+0xfe/0x390
+[ 3322.283624] Code: 8b 45 d0 65 48 2b 05 e9 ba bf 02 0f 85 97 02 00 00 48 8d 65 d8 4c 89 e0 5b 41 5c 41 5d 41 5e 41 5f 5d 31 d2 31 c9 31 f6 31 ff <45> 31 c0 45 31 c9 45 31 d2 45 31 db e9 51 5e e7 00 41 8b 45 04 25
+[ 3322.283625] RSP: 0018:ffffc93cc1103dd0 EFLAGS: 00010246
+[ 3322.283626] RAX: 0000000000000040 RBX: ffff89044ac6ab41 RCX: 0000000000000000
+[ 3322.283627] RDX: 0000000000000000 RSI: 0000000000000000 RDI: 0000000000000000
+[ 3322.283628] RBP: ffffc93cc1103e08 R08: 0000000000000000 R09: 0000000000000000
+[ 3322.283628] R10: 0000000000000000 R11: 0000000000000000 R12: ffff89044ac6ab40
+[ 3322.283629] R13: 00007cb6ec3f8e20 R14: 0000000000000040 R15: 0000000000000000
+[ 3322.283629] FS:  00007cb6ec3f96c0(0000) GS:ffff8905b5e5a000(0000) knlGS:0000000000000000
+[ 3322.283630] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[ 3322.283631] CR2: 00007cb6ed6c2000 CR3: 000000002f393001 CR4: 00000000000706f0
+[ 3322.283633] Call Trace:
+[ 3322.283633]  <TASK>
+[ 3322.283634]  ? ksys_read+0xce/0xf0
+[ 3322.283637]  __x64_sys_read+0x19/0x30
+[ 3322.283639]  x64_sys_call+0x2554/0x26e0
+[ 3322.283640]  do_syscall_64+0xd9/0x5a0
+[ 3322.283641]  ? arch_exit_to_user_mode_prepare.isra.0+0xd/0xe0
+[ 3322.283643]  ? do_syscall_64+0x116/0x5a0
+[ 3322.283644]  ? ksys_read+0xdb/0xf0
+[ 3322.283646]  ? arch_exit_to_user_mode_prepare.isra.0+0xd/0xe0
+[ 3322.283647]  ? do_syscall_64+0x116/0x5a0
+[ 3322.283648]  ? clear_bhb_loop+0x70/0xc0
+[ 3322.283650]  entry_SYSCALL_64_after_hwframe+0x76/0x7e
+[ 3322.283650] RIP: 0033:0x7cb6f551b9aa
+[ 3322.283652] Code: 55 48 89 e5 48 83 ec 20 48 89 55 e8 48 89 75 f0 89 7d f8 e8 88 c9 f7 ff 48 8b 55 e8 48 8b 75 f0 41 89 c0 8b 7d f8 31 c0 0f 05 <48> 3d 00 f0 ff ff 77 2e 44 89 c7 48 89 45 f8 e8 e2 c9 f7 ff 48 8b
+[ 3322.283669] RSP: 002b:00007cb6ec3f8df0 EFLAGS: 00000246 ORIG_RAX: 0000000000000000
+[ 3322.283670] RAX: ffffffffffffffda RBX: 00007cb6ec3f8e20 RCX: 00007cb6f551b9aa
+[ 3322.283671] RDX: 0000000000000040 RSI: 00007cb6ec3f8e20 RDI: 0000000000000009
+[ 3322.283671] RBP: 00007cb6ec3f8e10 R08: 0000000000000000 R09: 00007cb6ec3f96c0
+[ 3322.283672] R10: 0000000000000008 R11: 0000000000000246 R12: 000000000000003d
+[ 3322.283672] R13: ffffffffffffff88 R14: 0000000000000000 R15: 00007ffeec8af120
+[ 3322.283683]  </TASK>
+[ 3322.283755] watchdog: BUG: soft lockup - CPU#3 stuck for 99s! [test_sbpipe:7313]
+[ 3322.283758] Modules linked in: sbpipe(OE) snd_seq_dummy snd_hrtimer qrtr snd_intel8x0 snd_ac97_codec ac97_bus intel_rapl_msr intel_rapl_common snd_pcm snd_seq_midi intel_uncore_frequency_common snd_seq_midi_event intel_pmc_core pmt_telemetry pmt_discovery pmt_class intel_pmc_ssram_telemetry intel_vsec snd_rawmidi ghash_clmulni_intel snd_seq binfmt_misc snd_seq_device aesni_intel snd_timer snd rapl vmwgfx drm_ttm_helper i2c_piix4 soundcore joydev vboxguest ttm i2c_smbus input_leds serio_raw mac_hid sch_fq_codel msr parport_pc ppdev lp parport efi_pstore nfnetlink dmi_sysfs ip_tables x_tables autofs4 hid_generic vga16fb usbhid hid vgastate psmouse video wmi ahci e1000 libahci pata_acpi [last unloaded: sbpipe(OE)]
+[ 3322.283775] CPU: 3 UID: 0 PID: 7313 Comm: test_sbpipe Tainted: G           OEL      7.0.0-56-generic #56~24.04.1-Ubuntu PREEMPT(lazy) 
+[ 3322.283777] Tainted: [O]=OOT_MODULE, [E]=UNSIGNED_MODULE, [L]=SOFTLOCKUP
+[ 3322.283778] Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+[ 3322.283779] RIP: 0010:_raw_spin_unlock_irqrestore+0x21/0x60
+[ 3322.283781] Code: 90 90 90 90 90 90 90 90 90 0f 1f 44 00 00 55 49 89 f0 48 89 e5 e8 9f 09 00 00 90 41 f7 c0 00 02 00 00 74 06 fb 0f 1f 44 00 00 <65> ff 0d a8 84 d8 01 74 13 5d 31 c0 31 d2 31 c9 31 f6 31 ff 45 31
+[ 3322.283782] RSP: 0018:ffffc93cc10a3a98 EFLAGS: 00010206
+[ 3322.283783] RAX: 0000000000000001 RBX: 0000000000000001 RCX: 0000000000000000
+[ 3322.283784] RDX: 0000000000000000 RSI: 0000000000000206 RDI: ffff8905446c0938
+[ 3322.283785] RBP: ffffc93cc10a3a98 R08: 0000000000000206 R09: 0000000000000000
+[ 3322.283785] R10: 0000000000000000 R11: 0000000000000000 R12: ffff8905446c0938
+[ 3322.283786] R13: 0000000000000001 R14: 0000000000000206 R15: 0000000000000000
+[ 3322.283786] FS:  00007cb6ebbf86c0(0000) GS:ffff8905b5f5a000(0000) knlGS:0000000000000000
+[ 3322.283787] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[ 3322.283788] CR2: 00007cb6f5577960 CR3: 000000002f393002 CR4: 00000000000706f0
+[ 3322.283790] Call Trace:
+[ 3322.283790]  <TASK>
+[ 3322.283791]  __wake_up+0x45/0x70
+[ 3322.283794]  sbpipe_read+0x1cb/0x230 [sbpipe]
+[ 3322.283796]  ? security_file_permission+0x61/0x170
+[ 3322.283798]  ? rw_verify_area+0x57/0x190
+[ 3322.283800]  vfs_read+0xba/0x390
+[ 3322.283801]  ? ksys_read+0xdb/0xf0
+[ 3322.283803]  ksys_read+0xce/0xf0
+[ 3322.283805]  __x64_sys_read+0x19/0x30
+[ 3322.283807]  x64_sys_call+0x2554/0x26e0
+[ 3322.283808]  do_syscall_64+0xd9/0x5a0
+[ 3322.283810]  ? _raw_spin_unlock_irqrestore+0x11/0x60
+[ 3322.283811]  ? __wake_up+0x45/0x70
+[ 3322.283831]  ? aa_file_perm+0x1af/0x3c0
+[ 3322.283834]  ? _raw_spin_unlock_irqrestore+0x11/0x60
+[ 3322.283835]  ? __wake_up+0x45/0x70
+[ 3322.283837]  ? vfs_read+0x173/0x390
+[ 3322.283839]  ? vfs_read+0x173/0x390
+[ 3322.283841]  ? arch_exit_to_user_mode_prepare.isra.0+0xd/0xe0
+[ 3322.283842]  ? do_syscall_64+0x116/0x5a0
+[ 3322.283843]  ? ksys_read+0xdb/0xf0
+[ 3322.283845]  ? arch_exit_to_user_mode_prepare.isra.0+0xd/0xe0
+[ 3322.283846]  ? do_syscall_64+0x116/0x5a0
+[ 3322.283847]  ? arch_exit_to_user_mode_prepare.isra.0+0xd/0xe0
+[ 3322.283848]  ? do_syscall_64+0x116/0x5a0
+[ 3322.283849]  ? clear_bhb_loop+0x70/0xc0
+[ 3322.283851]  entry_SYSCALL_64_after_hwframe+0x76/0x7e
+[ 3322.283851] RIP: 0033:0x7cb6f551b9aa
+[ 3322.283853] Code: 55 48 89 e5 48 83 ec 20 48 89 55 e8 48 89 75 f0 89 7d f8 e8 88 c9 f7 ff 48 8b 55 e8 48 8b 75 f0 41 89 c0 8b 7d f8 31 c0 0f 05 <48> 3d 00 f0 ff ff 77 2e 44 89 c7 48 89 45 f8 e8 e2 c9 f7 ff 48 8b
+[ 3322.283853] RSP: 002b:00007cb6ebbf7df0 EFLAGS: 00000246 ORIG_RAX: 0000000000000000
+[ 3322.283854] RAX: ffffffffffffffda RBX: 00007cb6ebbf7e20 RCX: 00007cb6f551b9aa
+[ 3322.283855] RDX: 0000000000000040 RSI: 00007cb6ebbf7e20 RDI: 000000000000000a
+[ 3322.283855] RBP: 00007cb6ebbf7e10 R08: 0000000000000000 R09: 00007cb6ebbf86c0
+[ 3322.283856] R10: 0000000000000008 R11: 0000000000000246 R12: 000000000000003d
+[ 3322.283856] R13: ffffffffffffff88 R14: 0000000000000000 R15: 00007ffeec8af120
+[ 3322.283858]  </TASK>
+[ 3322.284228] CPU: 0 UID: 0 PID: 0 Comm: swapper/0 Tainted: G           OEL      7.0.0-56-generic #56~24.04.1-Ubuntu PREEMPT(lazy) 
+[ 3322.284241] Tainted: [O]=OOT_MODULE, [E]=UNSIGNED_MODULE, [L]=SOFTLOCKUP
+[ 3322.284242] Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+[ 3322.284251] RIP: 0010:pv_native_safe_halt+0xb/0x10
+[ 3322.284254] Code: 22 df 31 ff c3 cc cc cc cc 66 0f 1f 44 00 00 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 eb 07 0f 00 2d b9 8e 16 00 fb f4 <e9> 40 38 01 00 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 83
+[ 3322.284255] RSP: 0018:ffffffffa5403de8 EFLAGS: 00010246
+[ 3322.284257] RAX: 0000000000000000 RBX: 0000000000000000 RCX: 0000000000000000
+[ 3322.284257] RDX: 0000000000000000 RSI: 0000000000000000 RDI: 0000000000000000
+[ 3322.284258] RBP: ffffffffa5403df0 R08: 0000000000000000 R09: 0000000000000000
+[ 3322.284258] R10: 0000000000000000 R11: 0000000000000000 R12: ffffffffa5413480
+[ 3322.284259] R13: 0000000000000000 R14: 0000000000000000 R15: 000000000008a000
+[ 3322.284260] FS:  0000000000000000(0000) GS:ffff8905b5dda000(0000) knlGS:0000000000000000
+[ 3322.284261] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[ 3322.284270] CR2: 000074555ccf4c20 CR3: 000000004af13002 CR4: 00000000000706f0
+[ 3322.284272] Call Trace:
+[ 3322.284273]  <TASK>
+[ 3322.284273]  ? default_idle+0x9/0x30
+[ 3322.284276]  arch_cpu_idle+0x9/0x10
+[ 3322.284278]  default_idle_call+0x33/0x120
+[ 3322.284279]  cpuidle_idle_call+0x117/0x200
+[ 3322.284312]  do_idle+0x90/0xf0
+[ 3322.284314]  cpu_startup_entry+0x29/0x30
+[ 3322.284315]  rest_init+0xde/0x100
+[ 3322.284316]  start_kernel+0x40b/0x510
+[ 3322.284429]  x86_64_start_reservations+0x18/0x30
+[ 3322.284447]  x86_64_start_kernel+0x106/0x150
+[ 3322.284449]  ? soft_restart_cpu+0x14/0x14
+[ 3322.284464]  common_startup_64+0x13e/0x141
+[ 3322.284466]  </TASK>
+[ 3322.284467] Sending NMI from CPU 0 to CPUs 3:
+[ 3332.289624] nmi_backtrace_stall_check: CPU 3: NMIs are not reaching exc_nmi() handler (CPU was never in an NMI handler function)
+[ 3332.289628] nmi_backtrace_stall_check: last activity: 1733419 jiffies ago.
+[ 3332.354245] sbpipe: unloaded
+[ 3468.787479] watchdog: BUG: soft lockup - CPU#0 stuck for 71s! [swapper/0:0]
+[ 3468.787499] Modules linked in: snd_seq_dummy snd_hrtimer qrtr snd_intel8x0 snd_ac97_codec ac97_bus intel_rapl_msr intel_rapl_common snd_pcm snd_seq_midi intel_uncore_frequency_common snd_seq_midi_event intel_pmc_core pmt_telemetry pmt_discovery pmt_class intel_pmc_ssram_telemetry intel_vsec snd_rawmidi ghash_clmulni_intel snd_seq binfmt_misc snd_seq_device aesni_intel snd_timer snd rapl vmwgfx drm_ttm_helper i2c_piix4 soundcore joydev vboxguest ttm i2c_smbus input_leds serio_raw mac_hid sch_fq_codel msr parport_pc ppdev lp parport efi_pstore nfnetlink dmi_sysfs ip_tables x_tables autofs4 hid_generic vga16fb usbhid hid vgastate psmouse video wmi ahci e1000 libahci pata_acpi [last unloaded: sbpipe(OE)]
+[ 3468.787653] CPU: 0 UID: 0 PID: 0 Comm: swapper/0 Tainted: G           OEL      7.0.0-56-generic #56~24.04.1-Ubuntu PREEMPT(lazy) 
+[ 3468.787655] Tainted: [O]=OOT_MODULE, [E]=UNSIGNED_MODULE, [L]=SOFTLOCKUP
+[ 3468.787656] Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+[ 3468.787658] RIP: 0010:pv_native_safe_halt+0xb/0x10
+[ 3468.787733] Code: 22 df 31 ff c3 cc cc cc cc 66 0f 1f 44 00 00 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 eb 07 0f 00 2d b9 8e 16 00 fb f4 <e9> 40 38 01 00 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 83
+[ 3468.787734] RSP: 0018:ffffffffa5403de8 EFLAGS: 00010246
+[ 3468.787736] RAX: 0000000000000000 RBX: 0000000000000001 RCX: 0000000000000000
+[ 3468.787737] RDX: 0000000000000000 RSI: 0000000000000000 RDI: 0000000000000000
+[ 3468.787737] RBP: ffffffffa5403df0 R08: 0000000000000000 R09: 0000000000000000
+[ 3468.787738] R10: 0000000000000000 R11: 0000000000000000 R12: ffffffffa5413480
+[ 3468.787738] R13: 0000000000000000 R14: 0000000000000000 R15: 000000000008a000
+[ 3468.787739] FS:  0000000000000000(0000) GS:ffff8905b5dda000(0000) knlGS:0000000000000000
+[ 3468.787740] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[ 3468.787741] CR2: 00007455875b9c20 CR3: 0000000003e6d004 CR4: 00000000000706f0
+[ 3468.787742] Call Trace:
+[ 3468.787756]  <TASK>
+[ 3468.787765]  ? default_idle+0x9/0x30
+[ 3468.787797]  arch_cpu_idle+0x9/0x10
+[ 3468.787799]  default_idle_call+0x33/0x120
+[ 3468.787800]  cpuidle_idle_call+0x117/0x200
+[ 3468.787814]  do_idle+0x90/0xf0
+[ 3468.787816]  cpu_startup_entry+0x29/0x30
+[ 3468.787818]  rest_init+0xde/0x100
+[ 3468.787819]  start_kernel+0x40b/0x510
+[ 3468.787846]  x86_64_start_reservations+0x18/0x30
+[ 3468.787849]  x86_64_start_kernel+0x106/0x150
+[ 3468.787851]  ? soft_restart_cpu+0x14/0x14
+[ 3468.787862]  common_startup_64+0x13e/0x141
+[ 3468.787864]  </TASK>
